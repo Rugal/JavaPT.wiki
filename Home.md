@@ -1,7 +1,7 @@
 #Welcome to the JavaPT wiki!
 Hello all!  
 
-My name is Rugal Bernstein, you can visit my github page [rugal.ga](http://rugal.ga).
+My name is Rugal Bernstein, you can visit my github page [rugal.ga](http://rugal.ga/development/2015/09/14/introduction-to-javapt/).
 
 Nice to see you in this page. I assume you are either a developer or a PT site master who want to find a Java based PT(private tracker).  After several days of development, this project is almost good here.  
 
